@@ -1,0 +1,18 @@
+[
+  {
+    "id": "log_1795065018888_ayr9y",
+    "scheduleId": "sched_1794921803267_zlrr0u",
+    "title": "Test Electric SUV",
+    "builderId": "usr_3",
+    "status": "published",
+    "timestamp": "2026-11-19T05:10:18.888Z"
+  },
+  {
+    "id": "log_1794921833285_lzb1c",
+    "scheduleId": "sched_1794921803267_8ipixp",
+    "title": "Test Luxury Villa",
+    "builderId": "usr_3",
+    "status": "published",
+    "timestamp": "2026-11-17T13:23:53.285Z"
+  }
+]

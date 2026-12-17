@@ -1,0 +1,501 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id               String            @id @default(uuid())
+  role             String            // 'buyer', 'builder', 'broker', 'service_provider', 'admin'
+  email            String            @unique
+  passwordHash     String
+  phone            String?           @unique
+  isActive         Boolean           @default(true)
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  
+  // Relations
+  profile          Profile?
+  businesses       BusinessMember[]
+  properties       Property[]
+  posts            Post[]
+  likes            Like[]
+  comments         Comment[]
+  follows          Follow[]
+  assignedLeads    Lead[]            @relation("AssignedLeads")
+  buyerLeads       Lead[]            @relation("BuyerLeads")
+  leadNotes        LeadNote[]
+  verifications    VerificationRecord[]
+  reports          Report[]
+  chats            Chat[]            @relation("UserChats")
+  messages         Message[]
+  projectFollows   ProjectFollower[]
+  
+  // Group Buying & Vehicle Relations
+  groupMemberships GroupMember[]
+  demandPools      DemandPool[]      @relation("CreatedDemandPools")
+  testDrives       TestDriveBooking[]
+}
+
+model Profile {
+  id          String   @id @default(uuid())
+  userId      String   @unique
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  firstName   String?
+  lastName    String?
+  avatarUrl   String?
+  bio         String?
+  location    String?
+  updatedAt   DateTime @updatedAt
+}
+
+model Business {
+  id                  String    @id @default(uuid())
+  category            String    // 'builder', 'agency', 'broker', 'architect', etc.
+  name                String
+  logoUrl             String?
+  coverUrl            String?
+  description         String?
+  establishedYear     Int?
+  email               String?
+  phone               String?
+  website             String?
+  gstNumber           String?
+  officeAddress       String?
+  city                String?
+  state               String?
+  pinCode             String?
+  reraRegistrationNo  String?
+  verificationStatus  String    @default("draft") // draft, pending, under_review, verified, rejected, info_required
+  verifiedAt          DateTime?
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  members             BusinessMember[]
+  projects            Project[]
+  documents           VerificationDocument[]
+  
+  // Group Buying Relations
+  groupDeals          GroupDeal[]
+  builderOffers       BuilderOffer[]
+}
+
+model BusinessMember {
+  id             String    @id @default(uuid())
+  businessId     String
+  business       Business  @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  userId         String
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role           String    // 'founder', 'owner', 'director', 'admin', 'rep'
+  designation    String?
+  contactDetails String?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@unique([businessId, userId])
+}
+
+model VerificationDocument {
+  id             String    @id @default(uuid())
+  businessId     String
+  business       Business  @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  documentType   String    // 'PAN', 'GST', 'RERA', 'Identity', 'Company_Registration'
+  fileUrl        String
+  status         String    @default("pending") // pending, verified, rejected
+  notes          String?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+}
+
+model Project {
+  id                 String    @id @default(uuid())
+  businessId         String
+  business           Business  @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  name               String
+  slug               String?   @unique
+  category           String?   // Residential, Commercial, etc.
+  projectType        String?
+  shortDescription   String?
+  description        String?
+  status             String?   // Upcoming, New Launch, etc.
+  
+  // Location
+  country            String?
+  state              String?
+  city               String?
+  locality           String?
+  address            String?
+  pinCode            String?
+  mapLocation        String?
+  latitude           Float?
+  longitude          Float?
+
+  // Pricing
+  startingPrice      Float?
+  maxPrice           Float?
+  pricePerSqft       Float?
+  
+  // Details
+  totalLandArea      String?
+  numberOfTowers     Int?
+  numberOfFloors     Int?
+  totalUnits         Int?
+  availableUnits     Int?
+  launchDate         DateTime?
+  possessionDate     DateTime?
+  constructionStatus String?
+  highlights         String?
+  
+  // Legal & Contact
+  reraId             String?
+  reraDetails        String?
+  approvalDetails    String?
+  contactPerson      String?
+  contactPhone       String?
+  contactEmail       String?
+  
+  verificationStatus String    @default("unverified")
+  publishStatus      String    @default("draft") // draft, published, archived
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+  
+  // Relations
+  properties         Property[]
+  posts              Post[]
+  leads              Lead[]
+  configurations     ProjectConfiguration[]
+  amenities          ProjectAmenity[]
+  media              ProjectMedia[]
+  documents          ProjectDocument[]
+  followers          ProjectFollower[]
+  
+  // Group Buying
+  groupDeals         GroupDeal[]
+  builderOffers      BuilderOffer[]
+}
+
+model ProjectConfiguration {
+  id               String   @id @default(uuid())
+  projectId        String
+  project          Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  bhkType          String?
+  carpetArea       Float?
+  builtUpArea      Float?
+  unitSize         String?
+  price            Float?
+  paymentPlans     String?
+  createdAt        DateTime @default(now())
+}
+
+model ProjectAmenity {
+  id               String   @id @default(uuid())
+  projectId        String
+  project          Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  name             String
+  category         String?
+  createdAt        DateTime @default(now())
+}
+
+model ProjectMedia {
+  id               String   @id @default(uuid())
+  projectId        String
+  project          Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  url              String
+  type             String   // image, video, floor_plan, master_plan
+  isCover          Boolean  @default(false)
+  isLogo           Boolean  @default(false)
+  sortOrder        Int      @default(0)
+  createdAt        DateTime @default(now())
+}
+
+model ProjectDocument {
+  id               String   @id @default(uuid())
+  projectId        String
+  project          Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  title            String
+  url              String
+  type             String   // brochure, legal, other
+  createdAt        DateTime @default(now())
+}
+
+model ProjectFollower {
+  id               String   @id @default(uuid())
+  projectId        String
+  project          Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  userId           String
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt        DateTime @default(now())
+  
+  @@unique([projectId, userId])
+}
+
+model Property {
+  id                 String       @id @default(uuid())
+  projectId          String?
+  project            Project?     @relation(fields: [projectId], references: [id], onDelete: SetNull)
+  ownerId            String
+  owner              User         @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  title              String
+  description        String?
+  propertyType       String?
+  status             String       @default("available")
+  price              Float?
+  areaSqft           Float?
+  bedrooms           Int?
+  bathrooms          Int?
+  verificationStatus String       @default("unverified")
+  createdAt          DateTime     @default(now())
+  
+  siteVisits         SiteVisit[]
+}
+
+model Post {
+  id               String    @id @default(uuid())
+  authorId         String
+  author           User      @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  content          String
+  postType         String?
+  price            String?
+  imageUrl         String?
+  relatedProjectId String?
+  project          Project?  @relation(fields: [relatedProjectId], references: [id], onDelete: SetNull)
+  beds             Int?
+  baths            Int?
+  sqft             Int?
+  createdAt        DateTime  @default(now())
+}
+
+model Like {
+  id         String   @id @default(uuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  entityType String
+  entityId   String
+  createdAt  DateTime @default(now())
+
+  @@unique([userId, entityType, entityId])
+}
+
+model Comment {
+  id         String   @id @default(uuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  entityType String
+  entityId   String
+  content    String
+  createdAt  DateTime @default(now())
+}
+
+model Follow {
+  id          String   @id @default(uuid())
+  followerId  String
+  follower    User     @relation(fields: [followerId], references: [id], onDelete: Cascade)
+  targetType  String
+  targetId    String
+  createdAt   DateTime @default(now())
+
+  @@unique([followerId, targetType, targetId])
+}
+
+model Lead {
+  id          String      @id @default(uuid())
+  buyerId     String?
+  buyer       User?       @relation("BuyerLeads", fields: [buyerId], references: [id], onDelete: SetNull)
+  assignedTo  String?
+  assignee    User?       @relation("AssignedLeads", fields: [assignedTo], references: [id], onDelete: SetNull)
+  projectId   String?
+  project     Project?    @relation(fields: [projectId], references: [id])
+  status      String      @default("new")
+  aiScore     String?
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  notes       LeadNote[]
+  siteVisits  SiteVisit[]
+}
+
+model LeadNote {
+  id        String   @id @default(uuid())
+  leadId    String
+  lead      Lead     @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  authorId  String
+  author    User     @relation(fields: [authorId], references: [id])
+  content   String
+  createdAt DateTime @default(now())
+}
+
+model SiteVisit {
+  id          String    @id @default(uuid())
+  leadId      String
+  lead        Lead      @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  propertyId  String?
+  property    Property? @relation(fields: [propertyId], references: [id])
+  scheduledAt DateTime
+  status      String    @default("pending")
+  createdAt   DateTime  @default(now())
+}
+
+model VerificationRecord {
+  id          String   @id @default(uuid())
+  entityType  String
+  entityId    String
+  verifiedById String?
+  verifiedBy  User?    @relation(fields: [verifiedById], references: [id])
+  status      String
+  notes       String?
+  createdAt   DateTime @default(now())
+}
+
+model Report {
+  id          String   @id @default(uuid())
+  reporterId  String
+  reporter    User     @relation(fields: [reporterId], references: [id], onDelete: Cascade)
+  entityType  String
+  entityId    String
+  reason      String
+  resolved    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+}
+
+model Chat {
+  id           String     @id @default(uuid())
+  participants User[]     @relation("UserChats")
+  messages     Message[]
+  lastMessage  String?
+  updatedAt    DateTime   @default(now())
+}
+
+model Message {
+  id        String   @id @default(uuid())
+  chatId    String
+  chat      Chat     @relation(fields: [chatId], references: [id], onDelete: Cascade)
+  senderId  String
+  sender    User     @relation(fields: [senderId], references: [id], onDelete: Cascade)
+  content   String
+  createdAt DateTime @default(now())
+}
+
+// ------------------------------------------------------
+// Group Buying Feature Models (Multi-Asset: Real Estate & Vehicles)
+// ------------------------------------------------------
+
+model GroupDeal {
+  id             String        @id @default(uuid())
+  businessId     String
+  business       Business      @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  projectId      String?
+  project        Project?      @relation(fields: [projectId], references: [id], onDelete: SetNull)
+  category       String        @default("property") // 'property', 'car', 'bike', 'commercial'
+  title          String
+  description    String?
+  config         String?       // BHK for property, or Trim/Variant for vehicles
+  brand          String?       // OEM Brand (e.g. Mahindra, Tata, Royal Enfield)
+  modelName      String?       // Model (e.g. Thar Roxx, Curvv EV, Hunter 350)
+  specsJson      String?       // JSON of power, torque, range, fuel, etc.
+  location       String?
+  imageUrl       String?
+  regularPrice   Float?
+  groupPrice     Float?
+  buyersNeeded   Int           @default(10)
+  expiresAt      DateTime
+  status         String        @default("active") // active, successful, expired
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  members        GroupMember[]
+  tiers          DealTier[]
+}
+
+model DealTier {
+  id             String    @id @default(uuid())
+  groupDealId    String
+  groupDeal      GroupDeal @relation(fields: [groupDealId], references: [id], onDelete: Cascade)
+  buyersRequired Int
+  benefit        String
+}
+
+model DemandPool {
+  id             String        @id @default(uuid())
+  creatorId      String
+  creator        User          @relation("CreatedDemandPools", fields: [creatorId], references: [id], onDelete: Cascade)
+  category       String        @default("property") // 'property', 'car', 'bike'
+  targetModel    String?       // Vehicle model or Project preference
+  location       String
+  propertyType   String
+  bhk            String?
+  budgetMin      Float?
+  budgetMax      Float?
+  possessionYear String?
+  buyersNeeded   Int           @default(10)
+  purpose        String?
+  expiresAt      DateTime
+  status         String        @default("active") // active, fulfilled, expired
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  members        GroupMember[]
+  builderOffers  BuilderOffer[]
+}
+
+model TestDriveBooking {
+  id             String    @id @default(uuid())
+  userId         String
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vehicleId      String
+  vehicleName    String
+  dealerName     String
+  bookingType    String    // 'doorstep' | 'showroom'
+  deliveryAddress String?
+  preferredDate  DateTime
+  timeSlot       String
+  driverLicense  String?
+  status         String    @default("confirmed") // pending, confirmed, completed, cancelled
+  createdAt      DateTime  @default(now())
+}
+
+
+model GroupMember {
+  id             String      @id @default(uuid())
+  userId         String
+  user           User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  // Can belong to either a builder's GroupDeal or a buyer's DemandPool
+  groupDealId    String?
+  groupDeal      GroupDeal?  @relation(fields: [groupDealId], references: [id], onDelete: Cascade)
+  demandPoolId   String?
+  demandPool     DemandPool? @relation(fields: [demandPoolId], references: [id], onDelete: Cascade)
+  
+  // Preferences collected during join
+  preferredUnit  String?
+  budget         Float?
+  purpose        String?
+  timeline       String?
+  
+  joinedAt       DateTime    @default(now())
+}
+
+model BuilderOffer {
+  id             String      @id @default(uuid())
+  demandPoolId   String
+  demandPool     DemandPool  @relation(fields: [demandPoolId], references: [id], onDelete: Cascade)
+  businessId     String
+  business       Business    @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  projectId      String?
+  project        Project?    @relation(fields: [projectId], references: [id], onDelete: SetNull)
+  
+  unitType       String
+  basePrice      Float
+  specialBenefit String
+  message        String?
+  validUntil     DateTime
+  status         String      @default("pending") // pending, accepted, rejected
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+}
+

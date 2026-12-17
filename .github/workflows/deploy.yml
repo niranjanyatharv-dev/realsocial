@@ -1,0 +1,80 @@
+name: Deploy RealSocial to Production Server
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build-and-verify:
+    name: Build & Verify Backend and Frontend
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install backend dependencies and generate Prisma client
+        working-directory: backend
+        run: |
+          npm ci
+          npx prisma generate
+
+      - name: Install frontend dependencies and build Next.js app
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
+
+  deploy:
+    name: Deploy to Server via SSH & PM2
+    needs: build-and-verify
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Configure SSH and deploy to server
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+        run: |
+          if [ -z "$SSH_PRIVATE_KEY" ] || [ -z "$SSH_HOST" ] || [ -z "$SSH_USER" ]; then
+            echo "Missing required secrets: SSH_PRIVATE_KEY, SSH_HOST, SSH_USER"
+            exit 1
+          fi
+
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+
+          ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes "$SSH_USER@$SSH_HOST" '
+            set -euo pipefail
+            APP_DIR="/root/realsocial"
+
+            cd "$APP_DIR"
+            git fetch origin main
+            git reset --hard origin/main
+
+            cd "$APP_DIR/backend"
+            npm ci
+            npx prisma generate
+            npx prisma db push
+
+            cd "$APP_DIR/web"
+            npm ci
+            npm run build
+
+            cd "$APP_DIR"
+            pm2 delete realsocial-backend realsocial-frontend 2>/dev/null || true
+            pm2 start ecosystem.config.cjs --update-env
+            pm2 save
+            pm2 list
+          '

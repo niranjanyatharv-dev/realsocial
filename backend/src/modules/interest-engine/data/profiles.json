@@ -1,0 +1,214 @@
+{
+  "usr_3": {
+    "userId": "usr_3",
+    "topCategory": "general",
+    "affinities": {
+      "general": 1
+    },
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-16T07:54:14.720Z",
+    "updatedAt": "2026-12-16T07:54:14.720Z"
+  },
+  "91079238-9908-4c18-9ab5-2c3b5ee19e33": {
+    "userId": "91079238-9908-4c18-9ab5-2c3b5ee19e33",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-11-17T13:58:49.070Z",
+    "updatedAt": "2026-11-17T13:58:49.070Z"
+  },
+  "9521ddd9-588b-41f4-930f-f395e623f43d": {
+    "userId": "9521ddd9-588b-41f4-930f-f395e623f43d",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-11-17T16:19:19.477Z",
+    "updatedAt": "2026-11-17T16:19:19.477Z"
+  },
+  "usr_5": {
+    "userId": "usr_5",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-14T09:43:24.590Z",
+    "updatedAt": "2026-12-14T09:43:24.590Z"
+  },
+  "usr_4": {
+    "userId": "usr_4",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-14T09:45:25.336Z",
+    "updatedAt": "2026-12-14T09:45:25.336Z"
+  },
+  "1b0d4dca-ce3f-4521-9d63-040703ceea41": {
+    "userId": "1b0d4dca-ce3f-4521-9d63-040703ceea41",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-12T12:22:40.083Z",
+    "updatedAt": "2026-12-12T12:22:40.083Z"
+  },
+  "615b5bc9-4b71-4b07-a93b-250c0179a6c2": {
+    "userId": "615b5bc9-4b71-4b07-a93b-250c0179a6c2",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-14T09:29:03.262Z",
+    "updatedAt": "2026-12-14T09:29:03.262Z"
+  },
+  "super-admin-root": {
+    "userId": "super-admin-root",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-14T09:46:37.820Z",
+    "updatedAt": "2026-12-14T09:46:37.820Z"
+  },
+  "stu-1796127269614-1": {
+    "userId": "stu-1796127269614-1",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-14T09:31:42.625Z",
+    "updatedAt": "2026-12-14T09:31:42.625Z"
+  },
+  "e5b342db-84df-4074-856c-5d35392bf936": {
+    "userId": "e5b342db-84df-4074-856c-5d35392bf936",
+    "topCategory": "general",
+    "affinities": {
+      "general": 1
+    },
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "active_browser",
+    "explicit": {},
+    "lastUpdated": "2026-12-16T13:04:52.716Z",
+    "updatedAt": "2026-12-16T13:04:52.716Z"
+  },
+  "67a84caa-04d9-4c36-9557-92b662cfe6e3": {
+    "userId": "67a84caa-04d9-4c36-9557-92b662cfe6e3",
+    "topCategory": "general",
+    "affinities": {
+      "general": 0.454,
+      "cars": 0.364,
+      "luxury_ev": 0.182
+    },
+    "brandPreferences": {
+      "Mahindra Auto": 1.8383190692279627,
+      "Tata Motors": 0.9191595346139814
+    },
+    "priceBandPreferences": {},
+    "intentTier": "active_browser",
+    "explicit": {},
+    "lastUpdated": "2026-12-17T09:51:16.326Z",
+    "updatedAt": "2026-12-17T09:51:16.326Z"
+  },
+  "d44bbaa6-f578-4e9b-b3f2-9ce1cf7e62b2": {
+    "userId": "d44bbaa6-f578-4e9b-b3f2-9ce1cf7e62b2",
+    "topCategory": "general",
+    "affinities": {
+      "general": 1
+    },
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-14T10:40:04.537Z",
+    "updatedAt": "2026-12-14T10:40:04.537Z"
+  },
+  "a049d924-7fc3-43a8-bcf7-0b3f833fb843": {
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "topCategory": "general",
+    "affinities": {
+      "general": 1
+    },
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "active_browser",
+    "explicit": {},
+    "lastUpdated": "2026-12-17T09:57:06.977Z",
+    "updatedAt": "2026-12-17T09:57:06.977Z"
+  },
+  "3c3176fd-7f85-439b-aff9-f785cd184fda": {
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "topCategory": "cars",
+    "affinities": {
+      "cars": 0.808,
+      "bikes": 0.068,
+      "general": 0.124
+    },
+    "brandPreferences": {
+      "Mahindra Auto": 31.20654526022044,
+      "TVS": 1.7995529964969017,
+      "TATA": 13.803719635305892
+    },
+    "priceBandPreferences": {},
+    "intentTier": "active_browser",
+    "explicit": {},
+    "lastUpdated": "2026-12-16T13:14:16.697Z",
+    "updatedAt": "2026-12-16T13:14:16.697Z"
+  },
+  "6f97cbc2-3176-40e1-b364-c2ab74cf63ba": {
+    "userId": "6f97cbc2-3176-40e1-b364-c2ab74cf63ba",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-16T10:44:33.367Z",
+    "updatedAt": "2026-12-16T10:44:33.367Z"
+  },
+  "79a3635c-d605-46f1-8daa-3ebc028a9ac6": {
+    "userId": "79a3635c-d605-46f1-8daa-3ebc028a9ac6",
+    "topCategory": "general",
+    "affinities": {
+      "general": 1
+    },
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-16T13:37:20.919Z",
+    "updatedAt": "2026-12-16T13:37:20.919Z"
+  },
+  "6de47721-be50-48a3-8de9-5e12f4352ada": {
+    "userId": "6de47721-be50-48a3-8de9-5e12f4352ada",
+    "topCategory": "general",
+    "affinities": {},
+    "brandPreferences": {},
+    "priceBandPreferences": {},
+    "intentTier": "casual",
+    "explicit": {},
+    "lastUpdated": "2026-12-16T13:33:23.256Z",
+    "updatedAt": "2026-12-16T13:33:23.256Z"
+  }
+}

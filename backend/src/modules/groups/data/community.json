@@ -1,0 +1,58 @@
+{
+  "ea8a6802-abdb-4e43-aed6-d077292aeb75": {
+    "posts": [
+      {
+        "id": "cpost_1797252069961_pva1s",
+        "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+        "authorName": "Test Bike",
+        "authorRole": "broker",
+        "content": "we are happy for that offer",
+        "likes": [],
+        "replies": [],
+        "createdAt": "2026-12-14T12:41:09.961Z"
+      }
+    ],
+    "poll": {
+      "question": "Which fleet benefit should we negotiate with the dealer if we hit target buyers?",
+      "optionA": "Free Extended Warranty + Accessories Pack",
+      "optionB": "Zero Insurance & Handling Fee Waiver",
+      "votesA": [],
+      "votesB": [
+        "usr_3",
+        "a049d924-7fc3-43a8-bcf7-0b3f833fb843"
+      ]
+    }
+  },
+  "461e51d0-1f8c-466a-961f-bc1adf53ab16": {
+    "posts": [],
+    "poll": {
+      "question": "Which benefit should we negotiate with the builder if we hit target buyers?",
+      "optionA": "Free Modular Kitchen",
+      "optionB": "Zero Stamp Duty / Registration Waiver",
+      "votesA": [],
+      "votesB": []
+    }
+  },
+  "a3f7b242-04bd-4665-a305-1d1aa47e1a88": {
+    "posts": [],
+    "poll": {
+      "question": "Which fleet benefit should we negotiate with the dealer if we hit target buyers?",
+      "optionA": "Free Extended Warranty + Accessories Pack",
+      "optionB": "Zero Insurance & Handling Fee Waiver",
+      "votesA": [],
+      "votesB": []
+    }
+  },
+  "13e900df-3653-46e3-a40d-26f3d1923a65": {
+    "posts": [],
+    "poll": {
+      "question": "Which fleet benefit should we negotiate with the dealer if we hit target buyers?",
+      "optionA": "Free Extended Warranty + Accessories Pack",
+      "optionB": "Zero Insurance & Handling Fee Waiver",
+      "votesA": [],
+      "votesB": [
+        "3c3176fd-7f85-439b-aff9-f785cd184fda"
+      ]
+    }
+  }
+}

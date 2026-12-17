@@ -1,0 +1,30 @@
+[
+  {
+    "id": "td_1797423717202_estyt",
+    "userId": "67a84caa-04d9-4c36-9557-92b662cfe6e3",
+    "vehicleId": "veh_1797411824395_v8sp7",
+    "vehicleName": "Punch",
+    "dealerName": "Raj Auto Dealer",
+    "bookingType": "home",
+    "deliveryAddress": "Plot 42, Hinjewadi Phase 1, Pune",
+    "preferredDate": "2026-12-17T12:21:57.202Z",
+    "timeSlot": "11:00 AM - 12:30 PM",
+    "driverLicense": null,
+    "status": "confirmed",
+    "createdAt": "2026-12-16T12:21:57.202Z"
+  },
+  {
+    "id": "td_1797411136322_31alq",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "vehicleId": "veh_1797250935986_j16on",
+    "vehicleName": "TVS iqub ismart",
+    "dealerName": "Raj Auto Dealer",
+    "bookingType": "showroom",
+    "deliveryAddress": null,
+    "preferredDate": "2026-12-17T08:52:16.322Z",
+    "timeSlot": "02:30 PM - 04:00 PM",
+    "driverLicense": null,
+    "status": "confirmed",
+    "createdAt": "2026-12-16T08:52:16.322Z"
+  }
+]

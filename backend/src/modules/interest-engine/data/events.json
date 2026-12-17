@@ -1,0 +1,1475 @@
+[
+  {
+    "id": "ev_1797241625530_am2pyc",
+    "userId": "guest",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797241625530
+  },
+  {
+    "id": "ev_1797241625531_kpdvk2",
+    "userId": "guest",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797241625531
+  },
+  {
+    "id": "ev_1797241633525_h32klc",
+    "userId": "guest",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797241633525
+  },
+  {
+    "id": "ev_1797244392623_dsldzp",
+    "userId": "d44bbaa6-f578-4e9b-b3f2-9ce1cf7e62b2",
+    "sessionId": "sess_hgz38i1",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "ee85f075-af05-4f44-bd23-ea3789abeb98"
+    },
+    "timestamp": 1797244392623
+  },
+  {
+    "id": "ev_1797244465615_x9p9b3",
+    "userId": "d44bbaa6-f578-4e9b-b3f2-9ce1cf7e62b2",
+    "sessionId": "sess_hgz38i1",
+    "eventType": "SAVE_ITEM",
+    "category": "general",
+    "weight": 4,
+    "metadata": {
+      "postId": "ee85f075-af05-4f44-bd23-ea3789abeb98"
+    },
+    "timestamp": 1797244465615
+  },
+  {
+    "id": "ev_1797244541631_99we16",
+    "userId": "e5b342db-84df-4074-856c-5d35392bf936",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "SAVE_ITEM",
+    "category": "general",
+    "weight": 4,
+    "metadata": {
+      "postId": "ee85f075-af05-4f44-bd23-ea3789abeb98"
+    },
+    "timestamp": 1797244541631
+  },
+  {
+    "id": "ev_1797244544453_at30ie",
+    "userId": "e5b342db-84df-4074-856c-5d35392bf936",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "SAVE_ITEM",
+    "category": "general",
+    "weight": 4,
+    "metadata": {
+      "postId": "63afd3de-14a3-4b7f-b030-4a44b9f657d0"
+    },
+    "timestamp": 1797244544453
+  },
+  {
+    "id": "ev_1797244559002_la77wb",
+    "userId": "d44bbaa6-f578-4e9b-b3f2-9ce1cf7e62b2",
+    "sessionId": "sess_hgz38i1",
+    "eventType": "SAVE_ITEM",
+    "category": "general",
+    "weight": 4,
+    "metadata": {
+      "postId": "ee85f075-af05-4f44-bd23-ea3789abeb98"
+    },
+    "timestamp": 1797244559002
+  },
+  {
+    "id": "ev_1797244938090_70n7vq",
+    "userId": "e5b342db-84df-4074-856c-5d35392bf936",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "e55e838d-7144-4ee4-bad1-bd7441912cc9"
+    },
+    "timestamp": 1797244938090
+  },
+  {
+    "id": "ev_1797244939937_2aidcm",
+    "userId": "e5b342db-84df-4074-856c-5d35392bf936",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "e55e838d-7144-4ee4-bad1-bd7441912cc9"
+    },
+    "timestamp": 1797244939937
+  },
+  {
+    "id": "ev_1797248703812_dh9a4b",
+    "userId": "guest",
+    "sessionId": "sess_0buhwxs",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "curvv-ev",
+      "brand": "Tata Passenger Electric Mobility",
+      "price": "₹17.49 Lakh - 21.99 Lakh"
+    },
+    "timestamp": 1797248703812
+  },
+  {
+    "id": "ev_1797248703812_nduecy",
+    "userId": "guest",
+    "sessionId": "sess_0buhwxs",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "curvv-ev",
+      "brand": "Tata Passenger Electric Mobility",
+      "price": "₹17.49 Lakh - 21.99 Lakh"
+    },
+    "timestamp": 1797248703812
+  },
+  {
+    "id": "ev_1797250950101_2y7538",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797250950101
+  },
+  {
+    "id": "ev_1797250950101_mnk660",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797250950101
+  },
+  {
+    "id": "ev_1797250950101_ar357m",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "VIEW_ITEM",
+    "category": "bikes",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797250935986_j16on",
+      "brand": "TVS",
+      "model": "TVS iqub ismart",
+      "price": "₹1.20 Lakh"
+    },
+    "timestamp": 1797250950101
+  },
+  {
+    "id": "ev_1797250958088_8l970d",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_kwphsa9",
+    "eventType": "DWELL_TIME",
+    "category": "bikes",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797250935986_j16on",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797250958088
+  },
+  {
+    "id": "ev_1797401430154_hk7shk",
+    "userId": "usr_3",
+    "sessionId": "sess_bt5o3ej",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "e55e838d-7144-4ee4-bad1-bd7441912cc9"
+    },
+    "timestamp": 1797401430154
+  },
+  {
+    "id": "ev_1797409102336_0oecmx",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-4"
+    },
+    "timestamp": 1797409102336
+  },
+  {
+    "id": "ev_1797409104854_1p35rv",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-4"
+    },
+    "timestamp": 1797409104854
+  },
+  {
+    "id": "ev_1797409107620_wl10u3",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-5"
+    },
+    "timestamp": 1797409107620
+  },
+  {
+    "id": "ev_1797409159761_zkxzti",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-0"
+    },
+    "timestamp": 1797409159761
+  },
+  {
+    "id": "ev_1797409167702_dv1c9d",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-1"
+    },
+    "timestamp": 1797409167702
+  },
+  {
+    "id": "ev_1797409193930_johpbe",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "e55e838d-7144-4ee4-bad1-bd7441912cc9"
+    },
+    "timestamp": 1797409193930
+  },
+  {
+    "id": "ev_1797409195648_d74jt3",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "ee85f075-af05-4f44-bd23-ea3789abeb98"
+    },
+    "timestamp": 1797409195648
+  },
+  {
+    "id": "ev_1797409198757_df22t1",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-6"
+    },
+    "timestamp": 1797409198757
+  },
+  {
+    "id": "ev_1797409201119_m01ioa",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-7"
+    },
+    "timestamp": 1797409201119
+  },
+  {
+    "id": "ev_1797409204212_uq2gsh",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-8"
+    },
+    "timestamp": 1797409204212
+  },
+  {
+    "id": "ev_1797409209437_1x1se2",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "63afd3de-14a3-4b7f-b030-4a44b9f657d0"
+    },
+    "timestamp": 1797409209437
+  },
+  {
+    "id": "ev_1797409215645_k0zskf",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "news-9"
+    },
+    "timestamp": 1797409215645
+  },
+  {
+    "id": "ev_1797409218255_16ukxy",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "e1b0f37e-6ea9-4f6e-b7f9-c90d9a83e7b1"
+    },
+    "timestamp": 1797409218255
+  },
+  {
+    "id": "ev_1797409227304_quz33k",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "97dd99f2-6053-470b-aafd-66f7f26cc0e6"
+    },
+    "timestamp": 1797409227304
+  },
+  {
+    "id": "ev_1797409232696_ywjary",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_6cdvffi",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "86f82103-d15a-4fbb-b8fa-3b40adc8fbbc"
+    },
+    "timestamp": 1797409232696
+  },
+  {
+    "id": "ev_1797411126185_zlw2mt",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797411126185
+  },
+  {
+    "id": "ev_1797411126186_fo3isc",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797411126186
+  },
+  {
+    "id": "ev_1797411126186_hy6xcd",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "bikes",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797250935986_j16on",
+      "brand": "TVS",
+      "model": "TVS iqub ismart",
+      "price": "₹1.20 Lakh"
+    },
+    "timestamp": 1797411126186
+  },
+  {
+    "id": "ev_1797411134178_qvnpsi",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "bikes",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797250935986_j16on",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797411134178
+  },
+  {
+    "id": "ev_1797411866343_h5083j",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797411866343
+  },
+  {
+    "id": "ev_1797411866343_8wexof",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797411866343
+  },
+  {
+    "id": "ev_1797411866343_bj9cm2",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797411866343
+  },
+  {
+    "id": "ev_1797411874338_z19m59",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797411874338
+  },
+  {
+    "id": "ev_1797411902699_5ih3tq",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797411902699
+  },
+  {
+    "id": "ev_1797411902699_2a3l62",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797411902699
+  },
+  {
+    "id": "ev_1797411902699_oyzyea",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797411902699
+  },
+  {
+    "id": "ev_1797411956972_x8leyh",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797411956972
+  },
+  {
+    "id": "ev_1797411956972_0m1iae",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797411956972
+  },
+  {
+    "id": "ev_1797411956972_y76co0",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797411956972
+  },
+  {
+    "id": "ev_1797411965065_4gh0qz",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797411965065
+  },
+  {
+    "id": "ev_1797412025990_1t2dom",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797412025990
+  },
+  {
+    "id": "ev_1797412025990_apls4h",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797412025990
+  },
+  {
+    "id": "ev_1797412025990_24jmy8",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797412025990
+  },
+  {
+    "id": "ev_1797412033978_7ngzk1",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797412033978
+  },
+  {
+    "id": "ev_1797412123565_sj1m4c",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797412123565
+  },
+  {
+    "id": "ev_1797412123565_lxh0p8",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797412123565
+  },
+  {
+    "id": "ev_1797412123565_tkhd34",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797412123565
+  },
+  {
+    "id": "ev_1797412526632_535xm2",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797412526632
+  },
+  {
+    "id": "ev_1797412526632_b6n2s7",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797412526632
+  },
+  {
+    "id": "ev_1797412526632_asg9ub",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797412526632
+  },
+  {
+    "id": "ev_1797412535078_js63ws",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797412535078
+  },
+  {
+    "id": "ev_1797412659082_cgjjrm",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797412659082
+  },
+  {
+    "id": "ev_1797412659082_vryde5",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797412659082
+  },
+  {
+    "id": "ev_1797412659082_n6aax8",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797412659082
+  },
+  {
+    "id": "ev_1797412667229_ssjsnu",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797412667229
+  },
+  {
+    "id": "ev_1797413185004_dyy0ec",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797413185004
+  },
+  {
+    "id": "ev_1797413185005_95hbaw",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797413185005
+  },
+  {
+    "id": "ev_1797413185005_cvgtcw",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797413185005
+  },
+  {
+    "id": "ev_1797413193167_f8d9np",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797413193167
+  },
+  {
+    "id": "ev_1797413301001_zbjg8o",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797413301001
+  },
+  {
+    "id": "ev_1797413301001_vp362g",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797413301001
+  },
+  {
+    "id": "ev_1797413301001_2p5ftd",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797413301001
+  },
+  {
+    "id": "ev_1797413309160_c40yvq",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797413309160
+  },
+  {
+    "id": "ev_1797413355266_400otf",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797413355266
+  },
+  {
+    "id": "ev_1797413355266_pujm98",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797413355266
+  },
+  {
+    "id": "ev_1797413355266_pey1fc",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797413355266
+  },
+  {
+    "id": "ev_1797413363406_6vp7ws",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797413363406
+  },
+  {
+    "id": "ev_1797415526632_ahb0li",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797415526632
+  },
+  {
+    "id": "ev_1797415526633_y1nnvf",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797415526633
+  },
+  {
+    "id": "ev_1797415526633_b84x4q",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797415526633
+  },
+  {
+    "id": "ev_1797415534685_pcf9iu",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797415534685
+  },
+  {
+    "id": "ev_1797415881914_5h92d2",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797415881914
+  },
+  {
+    "id": "ev_1797415881914_1rbrp7",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797415881914
+  },
+  {
+    "id": "ev_1797415881914_jio1fn",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797415881914
+  },
+  {
+    "id": "ev_1797415889907_cv4ijb",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797415889907
+  },
+  {
+    "id": "ev_1797418886493_41ycqx",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "63afd3de-14a3-4b7f-b030-4a44b9f657d0"
+    },
+    "timestamp": 1797418886493
+  },
+  {
+    "id": "ev_1797418991966_nbdfr8",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "ee85f075-af05-4f44-bd23-ea3789abeb98"
+    },
+    "timestamp": 1797418991966
+  },
+  {
+    "id": "ev_1797419013582_zv2ar3",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "SAVE_ITEM",
+    "category": "general",
+    "weight": 4,
+    "metadata": {
+      "postId": "e55e838d-7144-4ee4-bad1-bd7441912cc9"
+    },
+    "timestamp": 1797419013582
+  },
+  {
+    "id": "ev_1797420901152_rbw5an",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "2784a1a6-ae9a-4786-abb8-ddd3e1455bcd"
+    },
+    "timestamp": 1797420901152
+  },
+  {
+    "id": "ev_1797423530314_wkcdsv",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797423530315
+  },
+  {
+    "id": "ev_1797423530315_ljc62x",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797423530315
+  },
+  {
+    "id": "ev_1797423530315_v4u2hg",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797423530315
+  },
+  {
+    "id": "ev_1797423538411_15ofs6",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797423538411
+  },
+  {
+    "id": "ev_1797423556838_wojftv",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797423556838
+  },
+  {
+    "id": "ev_1797423556838_4g41n2",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797423556838
+  },
+  {
+    "id": "ev_1797423556838_ad36av",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "brand": "TATA",
+      "model": "Punch",
+      "price": "₹6.15"
+    },
+    "timestamp": 1797423556838
+  },
+  {
+    "id": "ev_1797423566237_0xbtkv",
+    "userId": "3c3176fd-7f85-439b-aff9-f785cd184fda",
+    "sessionId": "sess_922rwkk",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "veh_1797411824395_v8sp7",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797423566237
+  },
+  {
+    "id": "ev_1797425570025_of7oqz",
+    "userId": "guest",
+    "sessionId": "sess_ofdzg3i",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797425570025
+  },
+  {
+    "id": "ev_1797425570025_riwczc",
+    "userId": "guest",
+    "sessionId": "sess_ofdzg3i",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797425570025
+  },
+  {
+    "id": "ev_1797425578873_9achik",
+    "userId": "guest",
+    "sessionId": "sess_ofdzg3i",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797425578873
+  },
+  {
+    "id": "ev_1797425578873_kl968p",
+    "userId": "guest",
+    "sessionId": "sess_ofdzg3i",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797425578873
+  },
+  {
+    "id": "ev_1797425586876_xnmlbi",
+    "userId": "guest",
+    "sessionId": "sess_ofdzg3i",
+    "eventType": "DWELL_TIME",
+    "category": "cars",
+    "weight": 2.5,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "dwellSeconds": 8
+    },
+    "timestamp": 1797425586876
+  },
+  {
+    "id": "ev_1797425588079_jkcoka",
+    "userId": "67a84caa-04d9-4c36-9557-92b662cfe6e3",
+    "sessionId": "sess_wg017nk",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "c496b6cc-441a-460d-82f6-a880f790c369"
+    },
+    "timestamp": 1797425588079
+  },
+  {
+    "id": "ev_1797425702186_n7xw6w",
+    "userId": "79a3635c-d605-46f1-8daa-3ebc028a9ac6",
+    "sessionId": "sess_ofdzg3i",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "c496b6cc-441a-460d-82f6-a880f790c369"
+    },
+    "timestamp": 1797425702187
+  },
+  {
+    "id": "ev_1797426833464_pdmvsw",
+    "userId": "79a3635c-d605-46f1-8daa-3ebc028a9ac6",
+    "sessionId": "sess_ofdzg3i",
+    "eventType": "SAVE_ITEM",
+    "category": "general",
+    "weight": 4,
+    "metadata": {
+      "postId": "c496b6cc-441a-460d-82f6-a880f790c369"
+    },
+    "timestamp": 1797426833464
+  },
+  {
+    "id": "ev_1797427524899_5olx18",
+    "userId": "67a84caa-04d9-4c36-9557-92b662cfe6e3",
+    "sessionId": "sess_wg017nk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797427524899
+  },
+  {
+    "id": "ev_1797427524899_ku81fz",
+    "userId": "67a84caa-04d9-4c36-9557-92b662cfe6e3",
+    "sessionId": "sess_wg017nk",
+    "eventType": "VIEW_ITEM",
+    "category": "cars",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "thar-roxx",
+      "brand": "Mahindra Auto",
+      "model": "Mahindra Thar Roxx 4x4",
+      "price": "₹12.99 Lakh - 20.49 Lakh"
+    },
+    "timestamp": 1797427524899
+  },
+  {
+    "id": "ev_1797427524899_mi5o93",
+    "userId": "67a84caa-04d9-4c36-9557-92b662cfe6e3",
+    "sessionId": "sess_wg017nk",
+    "eventType": "VIEW_ITEM",
+    "category": "luxury_ev",
+    "weight": 1,
+    "metadata": {
+      "vehicleId": "veh_1797249117918_hl9is",
+      "brand": "Tata Motors",
+      "model": "Tata Curvv EV E2E",
+      "price": "1950000"
+    },
+    "timestamp": 1797427524899
+  },
+  {
+    "id": "ev_1797501435411_gewg3m",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_8uxr2wb",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "d157d297-ba77-4df2-9611-4b06cb6d439b"
+    },
+    "timestamp": 1797501435411
+  },
+  {
+    "id": "ev_1797501502421_dhjh9y",
+    "userId": "a049d924-7fc3-43a8-bcf7-0b3f833fb843",
+    "sessionId": "sess_8uxr2wb",
+    "eventType": "LIKE_ITEM",
+    "category": "general",
+    "weight": 2.5,
+    "metadata": {
+      "postId": "2784a1a6-ae9a-4786-abb8-ddd3e1455bcd"
+    },
+    "timestamp": 1797501502421
+  }
+]

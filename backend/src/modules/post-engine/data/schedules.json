@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sched_1794921803267_8ipixp",
+    "builderId": "usr_3",
+    "title": "Test Luxury Villa",
+    "category": "property",
+    "price": "₹2.5 Cr",
+    "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "content": "🔥 [AUTOMATED DEAL ALERT] Test Luxury Villa\n\n⚡ Exclusive Bulk-Buy Savings: 15% OFF OFF\n💰 Special Price: ₹2.5 Cr\n📍 Location: Whitefield Bangalore\n✨ Features / Specs: 4 BHK 3200 sqft\n\nStunning independent villa.\n\n\n#RealSocial #BulkBuyDeal #RealEstate #PropertyDeals #ExclusiveLaunch",
+    "rawDeal": {
+      "title": "Test Luxury Villa",
+      "category": "property",
+      "price": "₹2.5 Cr",
+      "discount": "15% OFF",
+      "location": "Whitefield Bangalore",
+      "specs": "4 BHK 3200 sqft",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "description": "Stunning independent villa."
+    },
+    "scheduledAt": "2026-11-17T13:23:23.267Z",
+    "status": "published",
+    "createdAt": "2026-11-17T13:23:23.267Z",
+    "updatedAt": "2026-11-17T13:23:53.285Z",
+    "publishedPostId": "86f82103-d15a-4fbb-b8fa-3b40adc8fbbc"
+  },
+  {
+    "id": "sched_1794921803267_zlrr0u",
+    "builderId": "usr_3",
+    "title": "Test Electric SUV",
+    "category": "car",
+    "price": "₹22 Lakh",
+    "imageUrl": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7",
+    "content": "🔥 [AUTOMATED DEAL ALERT] Test Electric SUV\n\n⚡ Exclusive Bulk-Buy Savings: ₹1.5L OFF OFF\n💰 Special Price: ₹22 Lakh\n📍 Location: Mumbai\n✨ Features / Specs: 480 km range ADAS\n\nDealer group deal open for bulk booking.\n\n\n#RealSocial #BulkBuyDeal #AutoDeals #CarBulkBuy",
+    "rawDeal": {
+      "title": "Test Electric SUV",
+      "category": "car",
+      "price": "₹22 Lakh",
+      "discount": "₹1.5L OFF",
+      "location": "Mumbai",
+      "specs": "480 km range ADAS",
+      "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7",
+      "description": "Dealer group deal open for bulk booking."
+    },
+    "scheduledAt": "2026-11-18T13:23:23.267Z",
+    "status": "published",
+    "createdAt": "2026-11-17T13:23:23.267Z",
+    "updatedAt": "2026-11-19T05:10:18.888Z",
+    "publishedPostId": "97dd99f2-6053-470b-aafd-66f7f26cc0e6"
+  }
+]
