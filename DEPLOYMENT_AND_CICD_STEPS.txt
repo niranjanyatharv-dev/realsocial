@@ -1,0 +1,175 @@
+================================================================================
+REALSOCIAL - SERVER DEPLOYMENT, PM2 CLEANUP & CI/CD PIPELINE GUIDE
+================================================================================
+
+Repository : https://github.com/niranjanyatharv-dev/realsocial.git
+Branch     : main
+Server     : root@129.121.124.242 (Ubuntu Linux, Node.js v22.23.5, PM2 v7.1.1)
+App Dir    : /root/realsocial
+Ports      : Frontend (Next.js) = 3000 | Backend (Express/Prisma) = 5002
+
+--------------------------------------------------------------------------------
+STEP 1: CHECK EXISTING PM2 DEPLOYMENT ON THE SERVER AND DELETE IT
+--------------------------------------------------------------------------------
+1. Connect to the server via SSH:
+   ssh root@129.121.124.242
+
+2. List all currently running PM2 processes:
+   pm2 list
+
+   Observed running processes before cleanup:
+   - id 3 : compliance           (kept untouched)
+   - id 5 : reviewqr             (kept untouched)
+   - id 8 : realsocial-backend   (old deployment in /root/realsocial/backend)
+   - id 9 : realsocial-frontend  (old deployment in /root/realsocial/web)
+
+3. Delete only the existing RealSocial PM2 processes and persist the PM2 list:
+   pm2 delete realsocial-backend realsocial-frontend
+   pm2 save
+   pm2 list
+
+4. Back up the old /root/realsocial directory before a clean Git deployment:
+   mv /root/realsocial /root/realsocial_backup_20261217
+
+--------------------------------------------------------------------------------
+STEP 2: PREPARE LOCAL PROJECT FOR GIT & PRODUCTION PM2
+--------------------------------------------------------------------------------
+1. Remove the nested .git directory inside web/ so the root repository tracks
+   both backend/ and web/ cleanly (instead of treating web/ as a submodule):
+   Remove-Item -Recurse -Force c:\realsocial\web\.git
+
+2. Create root .gitignore (c:\realsocial\.gitignore) to exclude:
+   - node_modules/ and **/node_modules/
+   - Build artifacts (dist/, web/.next/, web/out/, web/build/, web/.next.zip)
+   - Environment files (.env, backend/.env, web/.env*)
+   - SQLite database files & backups (backend/dev.db*, backend/prisma/dev.db*,
+     backend/prisma/backups/) so CI/CD pulls do not overwrite server data
+   - OS/editor artifacts (__MACOSX/, .DS_Store, *.tsbuildinfo, web/next-env.d.ts)
+
+3. Create production PM2 ecosystem file (c:\realsocial\ecosystem.config.cjs):
+   Note: Root package.json uses "type": "module", so CommonJS PM2 config uses .cjs.
+   - realsocial-backend:
+       cwd: ./backend
+       script: src/server.js
+       NODE_ENV=production, PORT=5002
+   - realsocial-frontend:
+       cwd: ./web
+       script: node_modules/next/dist/bin/next
+       args: start -p 3000
+       NODE_ENV=production, PORT=3000
+
+--------------------------------------------------------------------------------
+STEP 3: CREATE GITHUB ACTIONS CI/CD PIPELINE
+--------------------------------------------------------------------------------
+Created workflow file: .github/workflows/deploy.yml
+
+Triggers:
+- Push to branch: main
+- Manual trigger: workflow_dispatch
+
+Jobs:
+1. build-and-verify (runs on ubuntu-latest):
+   - Checks out repository (actions/checkout@v4)
+   - Sets up Node.js 22 (actions/setup-node@v4)
+   - Runs backend install & Prisma client generation:
+       cd backend && npm ci && npx prisma generate
+   - Runs frontend install & Next.js production build:
+       cd web && npm ci && npm run build
+
+2. deploy (needs: build-and-verify, runs on ubuntu-latest):
+   - Validates GitHub Secrets: SSH_PRIVATE_KEY, SSH_HOST, SSH_USER
+   - Configures SSH key & known_hosts via ssh-keyscan
+   - Connects to the server and executes:
+       cd /root/realsocial
+       git fetch origin main
+       git reset --hard origin/main
+       cd /root/realsocial/backend
+       npm ci
+       npx prisma generate
+       npx prisma db push
+       cd /root/realsocial/web
+       npm ci
+       npm run build
+       cd /root/realsocial
+       pm2 delete realsocial-backend realsocial-frontend 2>/dev/null || true
+       pm2 start ecosystem.config.cjs --update-env
+       pm2 save
+       pm2 list
+
+--------------------------------------------------------------------------------
+STEP 4: INITIALIZE GIT REPOSITORY AND PUSH TO GITHUB
+--------------------------------------------------------------------------------
+Run from c:\realsocial:
+   git init
+   git branch -M main
+   git remote add origin https://github.com/niranjanyatharv-dev/realsocial.git
+   git add .
+   git commit -m "first commit: realsocial app, PM2 config, and CI/CD workflow"
+   git push -u origin main
+
+--------------------------------------------------------------------------------
+STEP 5: DEPLOY PROJECT TO SERVER AND START VIA PM2
+--------------------------------------------------------------------------------
+1. Clone the repository on the server:
+   git clone https://github.com/niranjanyatharv-dev/realsocial.git /root/realsocial
+
+2. Restore backend/.env and upload the latest SQLite database:
+   On server:
+     cp /root/realsocial_backup_20261217/backend/.env /root/realsocial/backend/.env
+   From local machine:
+     scp c:\realsocial\backend\prisma\dev.db root@129.121.124.242:/root/realsocial/backend/prisma/dev.db
+
+   (backend/.env contains: PORT=5002, NODE_ENV=production, DATABASE_URL="file:./dev.db")
+
+3. Install dependencies, sync Prisma, and build Next.js on the server:
+   cd /root/realsocial/backend
+   npm ci
+   npx prisma generate
+   npx prisma db push
+
+   cd /root/realsocial/web
+   npm ci
+   npm run build
+
+4. Start both services with PM2 and save process list:
+   cd /root/realsocial
+   pm2 start ecosystem.config.cjs --update-env
+   pm2 save
+   pm2 list
+
+   Verified PM2 processes online:
+   - id 10 : realsocial-backend   (online, port 5002)
+   - id 11 : realsocial-frontend  (online, port 3000)
+
+--------------------------------------------------------------------------------
+STEP 6: VERIFY LIVE DEPLOYMENT
+--------------------------------------------------------------------------------
+Verified HTTP 200 responses on server and externally:
+- Frontend direct : http://129.121.124.242:3000/               -> HTTP 200
+- Backend API     : http://129.121.124.242:5002/api/v1/posts   -> HTTP 200
+- Frontend proxy  : http://localhost:3000/api/v1/posts         -> HTTP 200
+
+Note on Apache (/etc/apache2/sites-available/realsocial.conf):
+- Apache port 80 currently proxies /api/v1/ -> localhost:5002 and / -> localhost:3001
+  (where the "compliance" Next.js app runs). RealSocial frontend runs on port 3000.
+  Apache config was left untouched to avoid disrupting other hosted apps.
+
+--------------------------------------------------------------------------------
+STEP 7: ENABLE GITHUB ACTIONS AUTO-DEPLOY SECRETS (ONE-TIME GITHUB UI SETUP)
+--------------------------------------------------------------------------------
+The SSH public key (github-actions-deploy) is already authorized in
+/root/.ssh/authorized_keys on the server, and the matching private key is at:
+C:\Users\abc\.ssh\github_deploy
+
+To let the "Deploy to Server via SSH & PM2" job in GitHub Actions connect to
+the server on every push to main, add these 3 repository secrets in GitHub:
+  Repository -> Settings -> Secrets and variables -> Actions -> New repository secret
+
+  1. SSH_HOST        = 129.121.124.242
+  2. SSH_USER        = root
+  3. SSH_PRIVATE_KEY = <full contents of C:\Users\abc\.ssh\github_deploy>
+
+Once those 3 secrets are saved, any future push to main (or manual "Run workflow"
+from the GitHub Actions tab) will automatically build, verify, and deploy to
+the server via PM2.
+================================================================================
